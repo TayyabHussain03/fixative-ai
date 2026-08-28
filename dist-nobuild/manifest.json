@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "FixativeAI - Visual Feedback for AI Agents",
+  "version": "0.2.0",
+  "description": "Framework-agnostic visual feedback for AI coding agents. Works on React, Vue, WordPress, Laravel, Django, plain HTML — any web app.",
+  "permissions": ["activeTab", "storage", "scripting", "tabs"],
+  "action": {
+    "default_popup": "src/popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "src/background/service-worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://localhost/*", "http://127.0.0.1/*", "http://*/*", "https://*/*"],
+      "js": ["src/content/annotator.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "commands": {
+    "toggle-annotator": {
+      "suggested_key": {
+        "default": "Alt+A",
+        "mac": "Alt+A"
+      },
+      "description": "Toggle annotation mode"
+    }
+  }
+}

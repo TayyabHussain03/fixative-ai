@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      width: 280px;
+      margin: 0;
+      padding: 16px;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 13px;
+    }
+    h1 { font-size: 15px; margin: 0 0 12px; display: flex; align-items: center; gap: 6px; }
+    .status { padding: 8px; background: #f3f4f6; border-radius: 4px; margin-bottom: 12px; }
+    .status.active { background: #ddd6fe; color: #4c1d95; }
+    button {
+      width: 100%;
+      padding: 8px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 13px;
+      margin-bottom: 6px;
+    }
+    .btn-primary { background: #4f46e5; color: white; }
+    .btn-secondary { background: #f3f4f6; color: #374151; }
+    .shortcut { font-family: monospace; background: #e5e7eb; padding: 1px 5px; border-radius: 3px; font-size: 11px; }
+    .footer { color: #6b7280; font-size: 11px; margin-top: 12px; text-align: center; }
+  </style>
+</head>
+<body>
+  <h1>📍 FixativeAI</h1>
+  <div class="status" id="status">Loading...</div>
+  <button class="btn-primary" id="toggle">Toggle annotation mode</button>
+  <button class="btn-secondary" id="copy">Copy markdown to clipboard</button>
+  <div class="footer">Shortcut: <span class="shortcut">Alt+A</span></div>
+  <script src="popup.js"></script>
+</body>
+</html>

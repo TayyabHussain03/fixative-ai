@@ -1,0 +1,15 @@
+{
+  "name": "fixative-ai",
+  "version": "0.1.0",
+  "description": "Framework-agnostic visual feedback tool for AI coding agents",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@crxjs/vite-plugin": "^2.0.0",
+    "vite": "^5.4.0"
+  }
+}
